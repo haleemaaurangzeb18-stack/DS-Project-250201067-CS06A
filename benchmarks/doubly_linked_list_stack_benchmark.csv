@@ -1,0 +1,5 @@
+data_structure,N,build_ms,search_ms,nearest_ms,insert_ms,delete_ms,mixed_ms,estimated_memory_mb
+Doubly Linked List + Stack,10000,1,48,82,0,28,158,0.610352
+Doubly Linked List + Stack,25000,2,144,207,0,83,434,1.52588
+Doubly Linked List + Stack,50000,0,359,933,1,226,1519,3.05176
+Doubly Linked List + Stack,100000,12,2570,2831,0,1440,6841,6.10352
