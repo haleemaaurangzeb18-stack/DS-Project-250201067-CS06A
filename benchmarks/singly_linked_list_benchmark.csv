@@ -1,0 +1,5 @@
+data_structure,N,build_ms,search_ms,nearest_ms,insert_ms,delete_ms,mixed_ms,estimated_memory_mb
+Singly Linked List,10000,2,44,82,1,24,151,0.534058
+Singly Linked List,25000,3,130,224,0,78,432,1.33514
+Singly Linked List,50000,6,309,538,0,191,1038,2.67029
+Singly Linked List,100000,12,1660,2035,0,966,4661,5.34058
