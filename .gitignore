@@ -1,0 +1,5 @@
+*.exe
+*.o
+*.obj
+parcels.csv
+dataset_*.csv
