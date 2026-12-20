@@ -1,6 +1,6 @@
 # Smart Courier Route Optimization System
 
-**Course:** 209111 – Data Structures  
+**Course:**  Data Structures  
 **Instructor:** Hashim Ayub  
 **Student:** Haleema Aurangzeb (250201067), Section CS06A  
 **Semester:** Fall 2026
