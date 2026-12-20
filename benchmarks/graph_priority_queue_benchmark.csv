@@ -1,0 +1,5 @@
+data_structure,N,build_ms,search_ms,nearest_ms,insert_ms,delete_ms,mixed_ms,estimated_memory_mb
+Graph + Priority Queue,10000,41,0,0,28,0,28,2.45546
+Graph + Priority Queue,25000,303,0,3,35,0,38,6.13419
+Graph + Priority Queue,50000,1511,0,7,96,0,103,12.2612
+Graph + Priority Queue,100000,7752,0,24,195,0,219,24.5399
